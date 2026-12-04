@@ -39,7 +39,7 @@
     "marketplace": "npm run package && open https://marketplace.visualstudio.com/manage/publishers/kud"
   },
   "devDependencies": {
-    "@vscode/vsce": "^3.7.1"
+    "@vscode/vsce": "^4.1.1"
   },
   "repository": {
     "type": "git",
